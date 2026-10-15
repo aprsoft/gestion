@@ -1,0 +1,42 @@
+/node_modules
+/public/hot
+/public/storage
+/storage/*.key
+/vendor
+.env
+.env.backup
+.phpunit.result.cache
+docker-compose.override.yml
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+/.idea
+/.vscode
+
+# Respaldos y archivos de bases de datos
+*.sql
+*.sql.gz
+*.dump
+/1.- Respaldos/
+
+# Archivos temporales y registros
+*.log
+/C:\Users\Papito\Herd\aprsoft\storage\logs/
+
+# Respaldos de configuración
+.env.*
+!.env.example
+
+# Respaldos de código
+**/*Respaldos*/
+
+# Librerías publicadas
+/public/vendor/
+/routes/respaldos/
+
+# Respaldos comprimidos
+*.zip
+
+# Archivo de cuota FTP
+.ftpquota

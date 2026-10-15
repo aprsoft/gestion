@@ -1,0 +1,116 @@
+  /* Font Text Arial */
+  body, html, h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6, p {
+    font-family: Arial, sans-serif!important;
+  }
+  p, tr td {
+    font-size: 10px!important;
+  }
+
+  .table-condensed > thead > tr > th,
+  .table-condensed > tbody > tr > th,
+  .table-condensed > tfoot > tr > th,
+  .table-condensed > thead > tr > td,
+  .table-condensed > tbody > tr > td,
+  .table-condensed > tfoot > tr > td {
+    padding: 4px 20px;
+    text-align: left;
+  }
+
+  th {
+    background-color: lightblue;
+    border-radius: 10px;
+  }
+
+  .border-radius {
+    background-color: lightblue;
+    border-radius: 10px;
+    text-align: center;
+    height: 20px;
+    width: 100px; ;
+  }
+
+  .contenedor::after {
+    content: "";
+    clear: both;
+    display: table;
+    padding: 20px;
+  }
+
+  .box-logo {
+    float: left;
+    width: 15%;
+    margin-top: 20px;
+
+  }
+  .box-datos-empresa {
+    float: left;
+    width:  50%;
+
+  }
+  .box-folio {
+    float: left;
+    width:  30%;
+  }
+
+  .box-timbre {
+    float: left;
+    width:  40%;
+    font-size: 8px;
+    text-align: center;
+    padding: 10px;
+  }
+
+  .box-totales {
+    float: right;
+    width: 25%;
+    font-size: 12px;
+    padding: 10px;
+  }
+
+  .box-valores {
+    float: right;
+    width: 10%;
+    font-size: 12px;
+    padding: 10px;
+  }
+
+  div.indicador-servicio {
+    font-size: 8px;
+    text-align: center;
+  }
+
+  div.lugar-sii {
+    font-size: 13px;
+    text-align: center;
+  }
+
+  div.referencias {
+    font-size: 10px;
+    text-align: left;
+  }
+
+  div.encabezado-folio {
+    font-size: 15px;
+    text-align: center;
+    border:3px;
+    border-style: solid;
+    border-color: grey;
+    padding: 10px;
+  }
+
+  .bitacora{
+    padding: 10px;
+  }
+
+  .box-detalle-receptor-col1 {
+    float: left;
+    width: 70%;
+    margin-top: 20px;
+  }
+
+  .box-detalle-receptor-col2 {
+    float: left;
+    width: 30%;
+    margin-top: 20px;
+  }
+
